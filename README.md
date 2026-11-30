@@ -1,20 +1,20 @@
-**Loan Prediction Using Machine Learning**
+# Loan Prediction Using Machine Learning
 
-Predicting Loan Approval Using Applicant Information and Logistic Regression
+### Predicting Loan Approval Using Applicant Information and Logistic Regression
 
-Project Overview
+##  Project Overview
 
 This project focuses on predicting whether a loan application is likely to be approved or rejected based on applicant information such as income, credit history, marital status, education, dependents, and property area.
 
 The project follows an end-to-end machine learning workflow, including data preprocessing, exploratory data analysis, feature selection, model development, evaluation, and prediction.
 
-Business Problem
+##  Business Problem
 
 Financial institutions receive numerous loan applications and need to evaluate applicants based on different financial and personal factors.
 
 Manually assessing every application can be time-consuming. This project explores how machine learning can support the loan approval prediction process by identifying patterns in historical applicant data.
 
-Project Objectives
+##  Project Objectives
 
 - Analyze historical loan application data.
 - Understand factors associated with loan approval.
@@ -24,7 +24,7 @@ Project Objectives
 - Evaluate model performance using classification metrics.
 - Demonstrate loan prediction using a saved model.
 
-Dataset Information
+##  Dataset Information
 
 - **Dataset Source:** Kaggle
 - **Dataset File:** `loan_data_set.csv`
@@ -32,7 +32,7 @@ Dataset Information
 - **Original Columns:** 13
 - **Records After Missing-Value Removal:** 529
 
-Dataset Features
+### Dataset Features
 
 | Feature | Description |
 |---|---|
@@ -50,7 +50,7 @@ Dataset Features
 | Property_Area | Property location category |
 | Loan_Status | Loan approval status (target) |
 
-Tools & Technologies
+##  Tools & Technologies
 
 - Python
 - Pandas
@@ -62,9 +62,9 @@ Tools & Technologies
 - Power BI
 - Pickle
 
-Project Workflow
+##  Project Workflow
 
-1. Data Preprocessing
+### 1. Data Preprocessing
 
 - Imported the dataset using Pandas.
 - Inspected dataset structure and data types.
@@ -72,7 +72,7 @@ Project Workflow
 - Removed records containing missing values using `dropna()`.
 - Prepared the dataset for further analysis.
 
-2. Exploratory Data Analysis (EDA)
+### 2. Exploratory Data Analysis (EDA)
 
 **Univariate Analysis**
 - Identified quantitative and qualitative variables.
@@ -81,7 +81,7 @@ Project Workflow
 - Investigated potential outliers.
 - Analyzed skewness and kurtosis.
 
-Bivariate Analysis
+**Bivariate Analysis**
 
 Explored relationships between loan approval status and:
 - Applicant income
@@ -96,7 +96,7 @@ Explored relationships between loan approval status and:
 
 Used Seaborn visualizations to understand patterns in the data.
 
-3. Feature Selection
+### 3. Feature Selection
 
 Applied feature selection techniques, including:
 - Chi-Square test
@@ -111,9 +111,9 @@ The final Logistic Regression model used these five selected input features:
 4. Education_Not Graduate
 5. Property_Area_Semiurban
 
-4. Model Development
+### 4. Model Development
 
-Algorithm: Logistic Regression
+**Algorithm:** Logistic Regression
 
 - Separated independent and dependent variables.
 - Applied an 80:20 train-test split.
@@ -122,13 +122,13 @@ Algorithm: Logistic Regression
 - Used 5-fold cross-validation.
 - Optimized using macro F1-score.
 
-Hyperparameter Search:
+**Hyperparameter Search:**
 - C: 0.1, 1, 10
 - Class weights: None, Balanced
 - Penalty: L2
 - Solvers: lbfgs, liblinear, newton-cg
 
-5. Model Evaluation
+### 5. Model Evaluation
 
 Evaluated the model using:
 - Accuracy Score
@@ -138,7 +138,7 @@ Evaluated the model using:
 - Confusion Matrix
 - ROC-AUC Score
 
-Model Performance:
+**Model Performance:**
 
 | Metric | Result |
 |---|---:|
@@ -146,21 +146,21 @@ Model Performance:
 | Weighted F1-Score | 81.14% |
 | ROC-AUC | 0.8553 |
 
-Confusion Matrix:
+**Confusion Matrix:**
 
 | | Predicted Rejected | Predicted Approved |
 |---|---:|---:|
 | Actual Rejected | 16 | 17 |
 | Actual Approved | 1 | 72 |
 
-6. Model Deployment
+### 6. Model Deployment
 
 - Saved the trained Logistic Regression model using Pickle.
 - Loaded the saved model for prediction.
 - Implemented an applicant input-based prediction interface.
 - Demonstrated the loan approval prediction process.
 
-Power BI Dashboard
+##  Power BI Dashboard
 
 Developed a Power BI dashboard to visualize loan application information and approval status.
 
@@ -172,14 +172,14 @@ Dashboard highlights:
 - Property-area analysis
 - Applicant income and loan-term visualization
 
-Key Findings
+##  Key Findings
 
 - Credit history was included as an important feature in the final prediction model.
 - Applicant and co-applicant income were explored to understand income-related patterns.
 - Loan approval patterns were analyzed across property areas and applicant characteristics.
 - The final Logistic Regression model achieved 83.02% test accuracy on the selected features.
 
-Business Recommendations
+##  Business Recommendations
 
 - Use applicant information as supporting input for loan assessment.
 - Review credit history carefully as part of the evaluation process.
@@ -187,14 +187,14 @@ Business Recommendations
 - Use historical application patterns to support better risk assessment.
 - Combine model predictions with proper financial verification and human review.
 
-Limitations
+##  Limitations
 
 - The model uses a limited set of selected applicant features.
 - Missing-value records were removed rather than imputed in the final modeling workflow.
 - The model was trained on a historical dataset and may not represent current lending conditions.
 - Predictions should be treated as decision-support outputs, not automatic loan approval decisions.
 
-Project Structure
+##  Project Structure
 
 ```text
 Loan-Prediction-Using-Machine-Learning/
@@ -222,7 +222,7 @@ Loan-Prediction-Using-Machine-Learning/
 └── README.md
 ```
 
-Future Improvements
+##  Future Improvements
 
 - Explore additional classification algorithms.
 - Improve model performance through further experimentation.
@@ -230,7 +230,7 @@ Future Improvements
 - Improve deployment preprocessing and input validation.
 - Integrate a more robust prediction interface.
 
-Conclusion
+##  Conclusion
 
 This project demonstrates an end-to-end loan prediction workflow using Python and Machine Learning.
 
