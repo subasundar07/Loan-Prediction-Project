@@ -1,4 +1,4 @@
-Loan Prediction Using Machine Learning
+**Loan Prediction Using Machine Learning**
 
 Predicting Loan Approval Using Applicant Information and Logistic Regression
 
